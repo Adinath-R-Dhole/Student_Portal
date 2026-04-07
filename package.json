@@ -1,0 +1,23 @@
+{
+  "name": "student-info-portal",
+  "version": "1.0.0",
+  "description": "Student information form with a beautiful frontend and PostgreSQL backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "students",
+    "postgres",
+    "express",
+    "frontend"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  }
+}

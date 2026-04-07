@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registry</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Student Data Console</p>
+          <h1>Capture student information in a clean, modern dashboard.</h1>
+          <p class="hero-text">
+            Register names, IDs, branches, addresses, and location details in one
+            polished workflow, then store everything safely in PostgreSQL.
+          </p>
+          <div class="hero-pills">
+            <span>Responsive layout</span>
+            <span>Postgres-ready backend</span>
+            <span>Instant saved records</span>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="glow glow-one"></div>
+          <div class="glow glow-two"></div>
+          <div class="stat-card">
+            <strong>Live Intake</strong>
+            <span>Simple form, structured data, and fast review.</span>
+          </div>
+        </div>
+      </section>
+
+      <main class="content-grid">
+        <section class="panel form-panel">
+          <div class="panel-head">
+            <p class="section-tag">New Entry</p>
+            <h2>Add student details</h2>
+          </div>
+
+          <form id="studentForm" class="student-form">
+            <label>
+              <span>Full name</span>
+              <input type="text" name="fullName" placeholder="Aarav Sharma" required />
+            </label>
+
+            <label>
+              <span>Student ID</span>
+              <input type="text" name="studentId" placeholder="STU-2026-001" required />
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="aarav@example.com" />
+            </label>
+
+            <label>
+              <span>Phone</span>
+              <input type="tel" name="phone" placeholder="+91 98765 43210" />
+            </label>
+
+            <label>
+              <span>Branch</span>
+              <input type="text" name="branch" placeholder="Computer Science" required />
+            </label>
+
+            <label>
+              <span>City</span>
+              <input type="text" name="city" placeholder="Bengaluru" required />
+            </label>
+
+            <label>
+              <span>State</span>
+              <input type="text" name="stateName" placeholder="Karnataka" />
+            </label>
+
+            <label>
+              <span>Postal code</span>
+              <input type="text" name="postalCode" placeholder="560001" />
+            </label>
+
+            <label class="full-width">
+              <span>Address</span>
+              <textarea name="address" rows="4" placeholder="Street, area, landmark..." required></textarea>
+            </label>
+
+            <div class="form-actions full-width">
+              <button type="submit" id="submitButton">Save Student</button>
+              <p id="formStatus" class="form-status" aria-live="polite"></p>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel records-panel">
+          <div class="panel-head">
+            <p class="section-tag">Saved Records</p>
+            <h2>Recent students</h2>
+          </div>
+          <div id="recordsState" class="records-state">Loading student records...</div>
+          <div id="studentList" class="student-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
